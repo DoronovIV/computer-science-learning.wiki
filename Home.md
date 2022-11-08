@@ -30,10 +30,6 @@ And I think, after a quarter of a century, I've finally found a bit of informati
 ### Introduction to .NET and C# (~ 3 months)
  Basic .NET concepts. New syntax and mechanisms.
 
-### Useful links
-
-[Try url](computer-science-learning\code\c++\it-step-courses)
-
 ## Visual
 
 ### Ado Net + EFC  via  Win Forms + WPF (~ 3 months)
