@@ -1,8 +1,8 @@
 ## Introduction
 If you look through the commits or the issues list, you may see that I have used them pretty foolish (I would say) at first.
-As I am writing this right now, I have just understood their sense by observing our office guys using them.
+As I am writing this right now, I have just understood their sense by observing our office crew using them.
 
-To add some of my own context to several activities I performed at this repository, I've added some of my own features. Here you could see the list of those and some of the context they provide.
+To add some of my own context to several activities in this repository, I've added some of my own features. Here you could see the list of those and some of the context they provide.
 
 ## The list of my custom features
 Be adviced, this list could probably be incomplete since the subject is changing pretty fast. However, I am interested in providing as many pieces of information as possible to not get out of touch myself.
