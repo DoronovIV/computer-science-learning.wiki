@@ -1,40 +1,19 @@
 # My computer science learning
 
-An archive for old and a workspace for new projects and exercises on my educational path.
+## Welcome
+
+I don't think anyone will ever read this, I guess I'm writing it for myself for several purposes.
+First of all, I would like to have some practice in English language. For some reason, I cannot start writing essays like I did when prepairing for my English exam, but this here seems more fair and useful for me.
+Secondly, I'd like to have a practice in repository design. Write a few pages, compare them to what others do, learn from the mistakes, etc. Therefore, if you see some weird piece of construction in this place, try not to cringe too much.
 
 ## Disclaimer
 
-If someone happens to get here: I'm from Russia and sometimes I need to write
-some code for Russian-speaking folks to look at. Although I often try to write in 
-both langs to keep my brain fit.
+Read [this](https://github.com/DoronovIV/computer-science-learning/wiki/Disclaimer) if you see some unknown piece of language in the comments. 
 
-## Short reminder for myself
+## About me
 
-My whole life was a battle for tiny bits of motivation due to my mental disorder.
-It tried learning IT at a Russian university but to no luck.
-
-It was 2021 that I've started a full-time "Software Development" course at our local kind of private facility and I was surprised both by the community itself and by the attitude towards its craftship.
-
-And I think, after a quarter of a century, I've finally found a bit of information about my real place in this life. At this point, I've already understood that you can literally teach monkey to program for you and it's just a mater of will.
+A ['Who am I'](https://github.com/DoronovIV/computer-science-learning/wiki/Who-am-I) wiki page
 
 # Roadmap
 
-## See
-
-[Roadmap page](https://github.com/DoronovIV/computer-science-learning/wiki/Roadmap)
-
-## The topics left in our former course
-
-– Frontend: HTML, CSS, JS;
-
-– Teamworking and Team Project Management;
-
-– ASP.NET: back & front;
-
-– Java from scratch. (?)
-
-– PHP (???);
-
-– Android platform;
-
-– Unity.
+A ['Roadmap'](https://github.com/DoronovIV/computer-science-learning/wiki/Roadmap) wiki page
